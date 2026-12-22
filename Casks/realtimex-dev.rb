@@ -2,11 +2,11 @@ cask "realtimex-dev" do
   # Define what 'arch' should resolve to for each CPU
   arch arm: "-arm64", intel: ""
 
-  version "1.2.401-dev"
+  version "1.2.402-dev"
 
   # Provide both SHA256 hashes
-  sha256 arm:   "c29384f7ffd992b7405f2ed21cebcd78153a3ecad70246d7495231ecda6555f9",
-         intel: "e374b2cc59cbad5302c96dd550e83bdce3945a46162497c2f0cf261e775386db"
+  sha256 arm:   "a052fcf3bc36647bbb1c61e14fae1043ff61dff9d7f93b893e52e55f9908f150",
+         intel: "3bb3491a8e9141a47e30102c46635783abbf4392452604f0e32f0f440c7b3365"
 
   # Use the #{arch} variable in your URL
   url "https://github.com/therealtimex/realtimex/releases/download/v#{version}/RealTimeX.AI-#{version}#{arch}.dmg"
